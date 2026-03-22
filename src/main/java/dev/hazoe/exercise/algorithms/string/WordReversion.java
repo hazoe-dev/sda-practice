@@ -1,5 +1,7 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
-
+package dev.hazoe.exercise.algorithms.string;
+/*
+    StringBuilder pattern
+ */
 public class WordReversion {
     public static String reverseWords(String s) {
         // Step 1: separate words, automatically remove extra spaces

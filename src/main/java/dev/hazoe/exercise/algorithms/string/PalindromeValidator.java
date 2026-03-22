@@ -1,5 +1,7 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
-
+package dev.hazoe.exercise.algorithms.string;
+/*
+    Two Pointers Pattern
+ */
 public class PalindromeValidator {
 
     public static boolean isValidPalindrome(String str) {

@@ -1,8 +1,10 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
+package dev.hazoe.exercise.algorithms.string;
 
 import java.util.HashMap;
 import java.util.Map;
-
+/*
+    Sliding Window Pattern
+ */
 public class LongestSubstring {
     //in a window, there is not the repeated character
     public static int getLengthOfLongestSubstringWithoutRepeat(String input) {

@@ -1,6 +1,5 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
+package dev.hazoe.exercise.algorithms.string;
 
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

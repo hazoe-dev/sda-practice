@@ -1,4 +1,4 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
+package dev.hazoe.exercise.algorithms.string;
 
 import org.junit.jupiter.api.Test;
 

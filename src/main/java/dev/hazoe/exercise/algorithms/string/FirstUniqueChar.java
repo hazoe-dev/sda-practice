@@ -1,7 +1,9 @@
-package dev.hazoe.exercise.algorithms.string.hashmap_counting;
+package dev.hazoe.exercise.algorithms.string;
 
 import java.util.HashMap;
-
+/*
+    HashMap Counting Pattern
+ */
 public class FirstUniqueChar {
     public static int  getFirstUniqueChar(String str) {
         HashMap<Character, Integer> map = new HashMap<Character, Integer>();
